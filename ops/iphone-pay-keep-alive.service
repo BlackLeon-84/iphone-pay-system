@@ -1,0 +1,9 @@
+[Unit]
+Description=Verify the iPhone payroll Streamlit login
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/DATA/Documents/project/iphone-pay-system
+ExecStart=/DATA/Documents/project/iphone-pay-system/.venv/bin/python keep_alive_script.py
+TimeoutStartSec=6min
